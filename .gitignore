@@ -1,0 +1,37 @@
+# BREACH-R — Git Ignore Settings
+
+# 1. Environment & Config files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 2. Package & Build Caches
+node_modules/
+.next/
+out/
+build/
+dist/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# 3. Logs and local validation reports
+*.log
+backend_logs.txt
+lighthouse-results.json
+
+# 4. OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
